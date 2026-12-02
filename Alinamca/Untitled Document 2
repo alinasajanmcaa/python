@@ -1,0 +1,10 @@
+def area(l,b)
+ return(l*b)
+def per(l,b)
+ return 2*l(l+b)
+import math
+def area(r)
+ return math.pi*r*r
+def per(r)
+ return  
+ 
